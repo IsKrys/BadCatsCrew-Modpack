@@ -7,3 +7,5 @@ revertir.bat
 actualizar.ps1
 
 .gitignore
+
+.gitattributes
