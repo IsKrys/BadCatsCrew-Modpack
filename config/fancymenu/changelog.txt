@@ -1,2 +1,2 @@
 ﻿Ultima actualizacion (28/11/2026):
-- Prueba Actualizador Automatico
+- Version 1.0 del servidor de BadCatsCrew
