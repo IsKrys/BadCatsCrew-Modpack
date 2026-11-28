@@ -1,0 +1,18 @@
+filename = 'lapisreserve-1.0.8F.jar'
+name = 'Lapis Reserve'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.18.2', '1.19', '1.19.1', '1.19.2', '1.19.3', '1.19.4', '1.20', '1.20.1', '1.20.2', '1.20.3', '1.20.4' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = 'lapisreserve-1.0.8F.jar'
+
+[download]
+hash = '464fe83f0ffde102c24fbfde190d4aae94704c18'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 3787247
+project-id = 399679

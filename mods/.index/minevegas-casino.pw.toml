@@ -1,0 +1,18 @@
+filename = 'minevegas-casino-neoforge-1.20.1-1.1.2.jar'
+name = 'MineVegas Casino'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'minevegas-casino-neoforge-1.20.1-1.1.2.jar'
+
+[download]
+hash = 'a79ea858940e47e0142aa8204c0b9f8ce47c1b6d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9547899
+project-id = 1732776

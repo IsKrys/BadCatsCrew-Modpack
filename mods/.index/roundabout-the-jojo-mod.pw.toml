@@ -1,0 +1,18 @@
+filename = 'Roundabout-forge-1.20.1-3.7.4.jar'
+name = 'Roundabout: The JoJo Mod'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Roundabout-forge-1.20.1-3.7.4.jar'
+
+[download]
+hash = 'ec1a2dda7d4c2e0778d37f6054fc94ee951cf46c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9764086
+project-id = 1115305

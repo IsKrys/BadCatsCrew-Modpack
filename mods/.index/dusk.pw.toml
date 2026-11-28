@@ -1,0 +1,21 @@
+filename = 'dusk-1.20.1-3.7.jar'
+name = 'Dusk'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'dusk-1.20.1-3.7.jar'
+
+[download]
+hash = '2911c90f445c22cd7a09e7159dcb59e620ba1f61'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5578149
+project-id = 468908
+
+[[x-prismlauncher-dependencies]]
+addonId = '326652'
+type = 'REQUIRED'

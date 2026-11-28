@@ -1,0 +1,18 @@
+filename = 'Essential_1-5-2_forge_1-20-1.jar'
+name = 'Essential Mod'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Essential 1.5.2 [Forge 1.20.1]'
+
+[download]
+hash = '3ee77bfdc284c58a35ef6c9405d718ae4b73f94b'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9408319
+project-id = 546670

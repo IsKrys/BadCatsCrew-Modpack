@@ -1,0 +1,18 @@
+filename = 'CyclopsCore-1.20.1-1.19.10.jar'
+name = 'Cyclops Core'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'CyclopsCore-1.20.1-1.19.10.jar'
+
+[download]
+hash = '1b3dd8185c52bcc5c2bc1f8e425a0f4813af569f'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6414568
+project-id = 232758

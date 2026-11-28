@@ -1,0 +1,41 @@
+filename = 'twilightdelight-2.0.13.jar'
+name = "Twilight's Flavors & Delight"
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'twilightdelight-2.0.13.jar'
+
+[download]
+hash = '6c9c5443eb26e3248c12f286a3c90b582e33c8ea'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5802985
+project-id = 871735
+
+[[x-prismlauncher-dependencies]]
+addonId = '398521'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '532286'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '227639'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '679270'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '382016'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '306770'
+type = 'OPTIONAL'

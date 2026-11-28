@@ -1,0 +1,21 @@
+filename = 'MekanismTools-1.20.1-10.4.15.75.jar'
+name = 'Mekanism Tools'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'MekanismTools-1.20.1-10.4.15.75.jar'
+
+[download]
+hash = '9b210b8931cc2303dc14a3d3ccd57dac8e26b601'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6258800
+project-id = 268567
+
+[[x-prismlauncher-dependencies]]
+addonId = '268560'
+type = 'REQUIRED'

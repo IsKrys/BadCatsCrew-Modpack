@@ -1,0 +1,13 @@
+name = "BadCatsCrew"
+author = "IsKrys"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "13fd3354789d297f229a489ac1d4d7f881cb5e590372d3f89f95816cac2fc8d6"
+
+[versions]
+forge = "47.4.0"
+minecraft = "1.20.1"

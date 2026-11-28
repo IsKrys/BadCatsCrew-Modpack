@@ -1,0 +1,21 @@
+filename = 'woodworks-1.20.1-3.0.2.jar'
+name = 'Woodworks'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Woodworks 1.20.1 - 3.0.2'
+
+[download]
+hash = 'dc0022c3f785b2e0a16fdcaadb227963f117d851'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 6151448
+project-id = 543610
+
+[[x-prismlauncher-dependencies]]
+addonId = '382216'
+type = 'REQUIRED'

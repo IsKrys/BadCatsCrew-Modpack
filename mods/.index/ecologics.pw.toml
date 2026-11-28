@@ -1,0 +1,18 @@
+filename = 'ecologics-forge-1.20.1-2.2.0.jar'
+name = 'Ecologics'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Ecologics 2.2.0 (Forge 1.20.1)'
+
+[download]
+hash = 'c21e42b7a2cc36d0b1ac28034da7b49619ebe261'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4857272
+project-id = 570463

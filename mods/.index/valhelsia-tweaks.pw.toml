@@ -1,0 +1,21 @@
+filename = 'valhelsia_tweaks-forge-1.20.1-0.1.0.jar'
+name = 'Valhelsia Tweaks'
+side = 'server'
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Forge] Valhelsia Tweaks - 0.1.0'
+
+[download]
+hash = '7237daa6a2dc0b77157a2f8bf08f0cb1eeeb4970'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 4781848
+project-id = 377624
+
+[[x-prismlauncher-dependencies]]
+addonId = '416935'
+type = 'REQUIRED'
