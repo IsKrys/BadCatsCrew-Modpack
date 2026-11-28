@@ -1,3 +1,9 @@
 packwiz.exe
 .git/**
 mods/.index/**
+actualizar.bat
+revertir.bat
+
+actualizar.ps1
+
+.gitignore

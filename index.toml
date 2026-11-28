@@ -161,6 +161,10 @@ file = "config/fancymenu/assets/singleplayer_button_highlighted.png"
 hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
+file = "config/fancymenu/changelog.txt"
+hash = "5900441538c50ee1d77c3480ab3a83975d07828644d80b88075a41143b6647fd"
+
+[[files]]
 file = "config/fancymenu/config.txt"
 hash = "d9c213c0d0ef0bc41fcdc98000b5c20e5a5ae5592d48acb2b617d8c956c6c9b4"
 
