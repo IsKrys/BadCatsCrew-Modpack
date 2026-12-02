@@ -162,7 +162,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "11d0eb0aca2c6109d0794352c248532849b298f0d217fdb2cf7a151ab55d8a26"
+hash = "8f105bf3a3f5d32b718b448a5ad3ddcf73320970aec6281087584749d7ffb93b"
 
 [[files]]
 file = "config/fancymenu/config.txt"
@@ -821,8 +821,8 @@ file = "mods/KryptonReforged-0.2.3.jar"
 hash = "9b281428d0e7560b7b6e74cdc808c0ffd7a8e662ba84d1a12a6616b49cedec10"
 
 [[files]]
-file = "mods/Limitless Beyond Infinity-3.0.4-BCC-HOTFIX.jar"
-hash = "e8addcbf3ddc3ebcd130fbc77aa11ea72ac398deb41496f35687cd6cc1927df5"
+file = "mods/Limitless Beyond Infinity-3.0.4-BCC-EDITION.jar"
+hash = "d1ab8a6c998f79fd234ba59ce4e25392fcd73abfc31aca5ad947d03b3054644b"
 
 [[files]]
 file = "mods/Mekanism-1.20.1-10.4.15.75.jar"
