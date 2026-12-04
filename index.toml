@@ -162,7 +162,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "8f105bf3a3f5d32b718b448a5ad3ddcf73320970aec6281087584749d7ffb93b"
+hash = "4b6d4db349c86da3d61132fb971822ea7e42abb900733abdcdd331bf68205a44"
 
 [[files]]
 file = "config/fancymenu/config.txt"
@@ -667,6 +667,10 @@ hash = "957e59989cc8388bcc10c42c8f68c0f1e3afce8a066a02bb2b6d0f4d641cce55"
 [[files]]
 file = "mods/Aquaculture-1.20.1-2.5.5.jar"
 hash = "8189d09adde558cd2ef97627e9480e4b620c3fa1de7ed064d1c20346288841e5"
+
+[[files]]
+file = "mods/Ascension-Beyond-Mortality-2.0.0-alpha.35.jar"
+hash = "52419a6b903ccfb98ff81db848280b841adff9d617ed7965d4a8d4c5bcde4c1d"
 
 [[files]]
 file = "mods/BetterAdvancements-Forge-1.20.1-0.4.2.10.jar"
