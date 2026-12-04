@@ -1,2 +1,2 @@
-﻿Ultima actualizacion (03/12/2026):
-- **INTEGRACION DEL SISTEMA - VERSION: ALPHA** Finalmente llego, el sistema inspirado en solo leveling, todos pueden acceder, comenzando por crear el **RELOJ DEL ORIGEN**. Buena suerte a todos! <@&1276179898205077515>
+﻿Ultima actualizacion (04/12/2026):
+- Actualizacion: Diaria llega al tercer dia, pasa a dar 2 puntos en vez de 5 - Mascota tiene mas vida base y gana 2 puntos por nivel, ademas sube de nivel 4 veces mas rapido - Oleadas aparecen mas cerca del jugador. Balance Fixes
