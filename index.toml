@@ -162,7 +162,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "6044d32c60798f1b14728656bb23ebbd55340e372a5aa36054aac23f3d7e2700"
+hash = "e9fec705a519e39cfc19ae40dba6ad6023295d59fdb965c09af38af7e458473c"
 
 [[files]]
 file = "config/fancymenu/config.txt"
