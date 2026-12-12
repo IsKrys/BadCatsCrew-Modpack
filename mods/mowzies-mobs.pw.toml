@@ -1,0 +1,8 @@
+name = "Mowzie's Mobs"
+filename = "mowziesmobs-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/mowziesmobs-1.7.1.jar"
+hash-format = "sha256"
+hash = "ee243501efc070ee2b2947b96850da6f18b8910c44d56fa27f63f9eb173d2789"

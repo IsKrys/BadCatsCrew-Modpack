@@ -1,0 +1,8 @@
+name = "Limitless Beyond Infinity"
+filename = "Limitless Beyond Infinity-3.0.4-BCC-EDITION.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/Limitless.Beyond.Infinity-3.0.4-BCC-EDITION.jar"
+hash-format = "sha256"
+hash = "d1ab8a6c998f79fd234ba59ce4e25392fcd73abfc31aca5ad947d03b3054644b"

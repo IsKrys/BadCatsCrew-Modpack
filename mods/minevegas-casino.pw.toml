@@ -1,0 +1,8 @@
+name = "MineVegas Casino"
+filename = "minevegas-casino-neoforge-1.20.1-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/minevegas-casino-neoforge-1.20.1-1.1.2.jar"
+hash-format = "sha256"
+hash = "351e580ae8e22b56a688495b06fe3b4a43588fb76c7938a1090d4ec6ea5df3b2"

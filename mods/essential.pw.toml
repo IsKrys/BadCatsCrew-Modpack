@@ -1,0 +1,8 @@
+name = "Essential"
+filename = "Essential_1-5-2_forge_1-20-1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/Essential_1-5-2_forge_1-20-1.jar"
+hash-format = "sha256"
+hash = "1f1770813c21492741f03d89f7def5caa8249fb39c3c45850cbd0ff78810b121"

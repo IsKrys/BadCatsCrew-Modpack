@@ -1,0 +1,8 @@
+name = "AmbientSounds"
+filename = "AmbientSounds_FORGE_v6.1.8_mc1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/AmbientSounds_FORGE_v6.1.8_mc1.20.1.jar"
+hash-format = "sha256"
+hash = "4642e932f65a7d68f423b72e831ae74d750a99b9b27c315601a96ec2a95fbf60"

@@ -1,0 +1,8 @@
+name = "Ascension Beyond Mortality"
+filename = "Ascension-Beyond-Mortality-2.0.0-alpha.44.jar"
+side = "both"
+
+[download]
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/mods-releases-v1/Ascension-Beyond-Mortality-2.0.0-alpha.44.jar"
+hash-format = "sha256"
+hash = "e15d914ffca4340dd8bf169b4f902b61e2a70e4e82edf0a6bccff26067558806"
