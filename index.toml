@@ -162,7 +162,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "e9fec705a519e39cfc19ae40dba6ad6023295d59fdb965c09af38af7e458473c"
+hash = "cf063f3ef9e2d3db243b738a05e86b2d84338757a1588e82dd7083b3c980b331"
 
 [[files]]
 file = "config/fancymenu/config.txt"
@@ -670,7 +670,7 @@ hash = "8189d09adde558cd2ef97627e9480e4b620c3fa1de7ed064d1c20346288841e5"
 
 [[files]]
 file = "mods/Ascension-Beyond-Mortality-2.0.0-alpha.44.jar"
-hash = "2475e0f865dc7be3f3da3c561eb584d0145a3ee5471b44bc176989d3475fd07c"
+hash = "e15d914ffca4340dd8bf169b4f902b61e2a70e4e82edf0a6bccff26067558806"
 
 [[files]]
 file = "mods/BetterAdvancements-Forge-1.20.1-0.4.2.10.jar"
