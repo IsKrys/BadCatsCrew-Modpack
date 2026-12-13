@@ -1,2 +1,2 @@
 ﻿Ultima actualizacion (13/12/2026):
-- Integracion de Saints Dragons y Arreglo de Bugs
+- Fix y balance
