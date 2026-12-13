@@ -1,2 +1,2 @@
-﻿Ultima actualizacion (12/12/2026):
-- Muchos Cambios Yei
+﻿Ultima actualizacion (13/12/2026):
+- Integracion de Saints Dragons y Arreglo de Bugs

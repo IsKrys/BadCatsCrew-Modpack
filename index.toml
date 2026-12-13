@@ -162,7 +162,7 @@ hash = "21a139cef44a3636c65f0579cfcae95886cbd60f5a57ad6d5378817206cdaa13"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "cf063f3ef9e2d3db243b738a05e86b2d84338757a1588e82dd7083b3c980b331"
+hash = "6d33d99980a02968ca12c21dbb9cb117ba7ebaceebb8e2610b46f8eda630b73b"
 
 [[files]]
 file = "config/fancymenu/config.txt"
@@ -1540,6 +1540,10 @@ hash = "a6604dca75ad71b07926ff8ffbd555f48be1610936f3b03a91e9724289e622e5"
 file = "mods/roundabout.pw.toml"
 hash = "c3192ec1fc1df2e8fcfa974ec815b53df157adff4c6613a0b74bf95f5078b486"
 metafile = true
+
+[[files]]
+file = "mods/saintsdragons-0.9.88-ascension-compat-v5+forge-1.20.1.jar"
+hash = "1baf58263c11c9647cb0ea2f3ae74b044465a03caee05f3abf77f5f45586f43f"
 
 [[files]]
 file = "mods/savage_and_ravage-1.20.1-6.0.0.jar"
