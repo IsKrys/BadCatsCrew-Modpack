@@ -1,2 +1,2 @@
 ﻿Ultima actualizacion (13/12/2026):
-- Se agrego una mesa de billar pa despedir el server hasta pagar el otro haha y para ver si lo dejamos
+- Fixes
