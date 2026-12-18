@@ -94,7 +94,7 @@ hash = "0417d37148af040ad823ab8a84774c3a33aa0ae180f05f07abcfc522c5c0462e"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "e66d18c30d226af65cdbfff7b6058a6d27bd0d4032fd1c6d90778d887d2df858"
+hash = "d4bb6a445144e89bbdfbaa8e6db571309195ac25d4eacaec0c9dcfaba7b29bae"
 
 [[files]]
 file = "config/fml.toml"
@@ -545,6 +545,10 @@ file = "mods/DrawersTooltip-1.20.1-forge-8.0.0.jar"
 hash = "36933e899dea075020edcc32309cf42da1b01b83d3a7d89b9757af0f05de8183"
 
 [[files]]
+file = "mods/EnchantingInfuser-v8.0.3-1.20.1-Forge.jar"
+hash = "1fe75e73787718a864932415ce0785426c88b7051829ee34768ddbd2cf119fa5"
+
+[[files]]
 file = "mods/EnchantmentDescriptions-Forge-1.20.1-17.1.19.jar"
 hash = "d8501371240082c3436c03380f7a59820fd981e9c5d9fb2978a222ea114b23ae"
 
@@ -625,6 +629,14 @@ file = "mods/Neat-1.20.1-41-FORGE.jar"
 hash = "c850ba870e044f0e18d1dee236dc5863e9ad3b38a70c0741c72813776d35c11e"
 
 [[files]]
+file = "mods/OctoLib-FORGE-0.5.0.2+1.20.1.jar"
+hash = "ba29d707cb19c718f39a035218bab3f72046f734943a9be5d30efff82345b259"
+
+[[files]]
+file = "mods/OverflowingBars-v8.0.1-1.20.1-Forge.jar"
+hash = "43304f93366c8581b51c8d5198ebb2b1b726787c3aff5d280a4ef8971bdd0ea7"
+
+[[files]]
 file = "mods/Patchouli-1.20.1-84.1-FORGE.jar"
 hash = "9cc38ebb5e29b350222e337b7a5a2ba238c802230a89434ce00e90ee3026d056"
 
@@ -643,6 +655,10 @@ hash = "6a39bc6769addb4841074819f62e85feda5ed48395b39a2cbe26f4e01b8cc691"
 [[files]]
 file = "mods/Powah-5.0.11.jar"
 hash = "22f16ac88e8064f4f7fd94fb88fad3c8723dbd6fa5c11b7fd73c078c293184fa"
+
+[[files]]
+file = "mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar"
+hash = "103f1d46c16023e346802a9b2024db885cf8dc3a43ee5106bcd5ed8165073efd"
 
 [[files]]
 file = "mods/Quark-4.0-462.jar"
@@ -667,6 +683,10 @@ hash = "c1a76e93886210574d3f298c0461241fb711e52ac22c7a04d3236840f29e6576"
 [[files]]
 file = "mods/StorageDrawers-1.20.1-12.9.13.jar"
 hash = "f7d0df800bf13399c8d9e3b04d5723ed8468aca68224f4fb2133ac55bb4313a0"
+
+[[files]]
+file = "mods/Structory_1.20.x_v1.3.5.jar"
+hash = "f13e9f54fa5b7cdf09c3110bda9b79f8f60bd5bb0476fc5626c5e590dd46e6e1"
 
 [[files]]
 file = "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar"
@@ -1106,6 +1126,10 @@ file = "mods/guardvillagers-1.20.1-1.6.10.jar"
 hash = "9d38acf105612a130a77357d7efcbf60724a2a2280ff6d3939c85eb73250f308"
 
 [[files]]
+file = "mods/handcrafted-forge-1.20.1-3.0.6.jar"
+hash = "1da3c7c524bfb656bb370757af55f08f1678e8e1cb934e1c4c04aa773ed64a79"
+
+[[files]]
 file = "mods/handson_delight-forge-1.20.1-1.9.0.jar"
 hash = "c2ac80ee2318b924d61ae3ee3a3e593dcfda40d9b6e2f1ea246718248f239898"
 
@@ -1206,6 +1230,10 @@ file = "mods/modular-routers-12.1.1+mc1.20.1.jar"
 hash = "73927003853e062806916ce6cb009203bd083d0169de7380e114835a1fb8659d"
 
 [[files]]
+file = "mods/monsterexpansion-1.20.1-v0.7.6.jar"
+hash = "28fd406c53ec40d7164018ab8e35ab3b0a570e30138160fdcdd48c7a54775dcf"
+
+[[files]]
 file = "mods/moonlight-1.20-2.16.39-forge.jar"
 hash = "b8488c5004906c8d16f764dd121eaf1c01c7ef614a3f8d6b029f05c9bbcd7754"
 
@@ -1276,6 +1304,10 @@ hash = "eb0ff236212f83cfb04b39c72678282a1b964a5cfcb0cecb314e953f03347f14"
 [[files]]
 file = "mods/refurbished_furniture-forge-1.20.1-1.0.9.jar"
 hash = "8e5c0024dc5485cfe3633580508d973a42069c651fcdf9f1502201f8e516de0f"
+
+[[files]]
+file = "mods/relics-1.20.1-0.8.0.13.jar"
+hash = "2731d3b81533564c5d206faf94e4e8afaf928d97b47b720e5d6aaa017333096f"
 
 [[files]]
 file = "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar"
