@@ -22,7 +22,6 @@ ServerEvents.tags('item', event => {
   // ----- Valhelsia Tags -----
   event.add('valhelsia:ropes', [
     'farmersdelight:rope',
-    'immersiveengineering:wirecoil_structure_rope',
     'supplementaries:rope',
   ]);
 
@@ -32,8 +31,6 @@ ServerEvents.tags('item', event => {
   ]);
   
   event.add('valhelsia:capacitors', [
-    'createaddition:capacitor',
-    'pneumaticcraft:capacitor',
   ]);
 
   event.add('valhelsia:cheese', [
@@ -42,8 +39,6 @@ ServerEvents.tags('item', event => {
   ]);
 
   event.add('valhelsia:electron_tubes', [
-    'create:electron_tube',
-    'immersiveengineering:electron_tube',
   ]);
   
   event.add('valhelsia:furnaces', [
@@ -165,14 +160,12 @@ ServerEvents.tags('item', event => {
 
   event.add('valhelsia:ropes', [
     'farmersdelight:rope',
-    'immersiveengineering:wirecoil_structure_rope',
     'supplementaries:rope',
   ]);
 
   event.add('valhelsia:rose_quartz', [
     'biomesoplenty:rose_quartz_chunk',
     //'cave_enhancements:rose_quartz',
-    'create:rose_quartz',
   ]);
 
   event.add('forge:bones/wither', [
@@ -224,12 +217,10 @@ ServerEvents.tags('item', event => {
 
   // ----- Dusts -----
   event.add('forge:dusts', [
-    'botania:pixie_dust',
     'waystones:warp_dust',
   ]);
 
   event.add('forge:dusts/pixie', [
-    'botania:pixie_dust',
   ]);
 
   event.add('forge:dusts/warp', [
@@ -237,7 +228,6 @@ ServerEvents.tags('item', event => {
   ]);
 
   event.add('forge:flour/wheat', [
-    'pneumaticcraft:wheat_flour',
   ]);
 
   // ----- Logs / Wood -----
@@ -315,10 +305,5 @@ ServerEvents.tags('item', event => {
     'forbidden_arcanus:soulless_sandstone',
     'forbidden_arcanus:cut_soulless_sandstone',
     'forbidden_arcanus:polished_soulless_sandstone',
-  ]);
-
-  // Create Slice & Dice
-  event.add('sliceanddice:allowed_tools', [
-    //'galosphere_delight:silver_kitchen_hammer',
   ]);
 });

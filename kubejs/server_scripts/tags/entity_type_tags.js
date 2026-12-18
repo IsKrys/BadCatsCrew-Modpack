@@ -72,8 +72,6 @@ ServerEvents.tags('entity_type', event => {
     //'environmental:zombie_deer',
     'goblintraders:goblin_trader',
     'goblintraders:vein_goblin_trader',
-    'minecolonies:mummy',
-    'minecolonies:pharao',
     'quark:forgotten',
     'quark:wraith',
     //'savage_and_ravage:skeleton_villager',

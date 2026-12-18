@@ -1,0 +1,19 @@
+filename = 'BHMenu-Forge-1.20.1-2.4.2.jar'
+name = 'BisectHosting Server Integration Menu [FORGE]'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'forge' ]
+x-prismlauncher-lock-update = true
+x-prismlauncher-mc-versions = [ '1.20.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'BH Menu 1.20.1 V2.4.2'
+
+[download]
+hash = '404a71130bf34c8c71964b56adcf78854d37652c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 5761805
+project-id = 585546

@@ -28,15 +28,10 @@ JEIEvents.hideItems(event => {
     'minecraft:structure_void',
 
     // Ad Astra
-    'ad_astra:iron_rod',
-    'ad_astra:iron_plate',
     'ad_astra:steel_block',
     'ad_astra:steel_ingot',
     'ad_astra:steel_nugget',
-    'ad_astra:steel_plate',
 
-    // Advanced Peripherals
-    'advancedperipherals:rs_bridge',
 
     // Applied Energistics 2
     'ae2:facade',
@@ -92,9 +87,6 @@ JEIEvents.hideItems(event => {
     'citadel:effect_item',
     'citadel:fancy_item',
 
-    // Create
-    'create:copper_backtank_placeable',
-    'create:netherite_backtank_placeable',
 
     // Darker Depths
     'darkerdepths:silver_ore',
@@ -109,47 +101,7 @@ JEIEvents.hideItems(event => {
     'deeperdarker:sculk_vines_plant',
     'deeperdarker:otherside_portal',
 
-    // Domum Ornamentum
-    'domum_ornamentum:plain',
-    'domum_ornamentum:double_crossed',
-    'domum_ornamentum:framed',
-    'domum_ornamentum:side_framed',
-    'domum_ornamentum:up_gated',
-    'domum_ornamentum:down_gated',
-    'domum_ornamentum:one_crossed_lr',
-    'domum_ornamentum:one_crossed_rl',
-    'domum_ornamentum:horizontal_plain',
-    'domum_ornamentum:side_framed_horizontal',
-    'domum_ornamentum:shingle',
-    'domum_ornamentum:shingle_slab',
-    'domum_ornamentum:blockpaperwall',
-    'domum_ornamentum:blockpillar',
-    'domum_ornamentum:vanilla_fence_compat',
-    'domum_ornamentum:vanilla_wall_compat',
-    'domum_ornamentum:vanilla_slab_compat',
-    'domum_ornamentum:vanilla_trapdoors_compat',
-    'domum_ornamentum:vanilla_stairs_compat',
-    'domum_ornamentum:vanilla_fence_gate_compat',
-    'domum_ornamentum:vanilla_doors_compat',
-    'domum_ornamentum:fancy_trapdoors',
-    'domum_ornamentum:fancy_door',
-    'domum_ornamentum:panel',
 
-    // Embers
-    'embers:silver_nugget',
-    'embers:silver_ingot',
-    'embers:raw_silver',
-    'embers:silver_block',
-    'embers:raw_silver_block',
-    'embers:silver_ore',
-    'embers:deepslate_silver_ore',
-    'embers:lead_nugget',
-    'embers:lead_ingot',
-    'embers:raw_lead',
-    'embers:lead_block',
-    'embers:raw_lead_block',
-    'embers:lead_ore',
-    'embers:deepslate_lead_ore',
 
     // Enlightend
     'enlightened_end:cerulean_vine_tip',
@@ -202,46 +154,11 @@ JEIEvents.hideItems(event => {
     'enlightened_end:potted_indigo_sprouts',
     'enlightened_end:potted_indigo_roots',
 
-    // Every Compat
-    'everycomp:all_woods',
 
     // Farmer's Delight
     'farmersdelight:rope',
 
-    // Galosphere
-    'galosphere:silver_ore',
-    'galosphere:deepslate_silver_ore',
-    'galosphere:raw_silver_block',
-    'galosphere:raw_silver',
-    'galosphere:silver_ingot',
-    'galosphere:silver_nugget',
-    'galosphere:silver_block',
 
-    // Immersive Engineering
-    'immersiveengineering:ore_lead',
-    'immersiveengineering:deepslate_ore_lead',
-    'immersiveengineering:raw_lead',
-    'immersiveengineering:raw_block_lead',
-    'immersiveengineering:ingot_lead',
-    'immersiveengineering:storage_lead',
-    'immersiveengineering:nugget_lead',
-    'immersiveengineering:ore_uranium',
-    'immersiveengineering:deepslate_ore_uranium',
-    'immersiveengineering:raw_uranium',
-    'immersiveengineering:raw_block_uranium',
-    'immersiveengineering:ingot_uranium',
-    'immersiveengineering:storage_uranium',
-    'immersiveengineering:nugget_uranium',
-    'immersiveengineering:storage_steel',
-    'immersiveengineering:ingot_steel',
-    'immersiveengineering:nugget_steel',
-    'immersiveengineering:nugget_copper',
-    'immersiveengineering:fake_icon_birthday',
-    'immersiveengineering:fake_icon_lucky',
-    'immersiveengineering:fake_icon_drillbreak',
-    'immersiveengineering:fake_icon_ravenholm',
-    'immersiveengineering:fake_icon_fried',
-    'immersiveengineering:fake_icon_bttf',
 
     // Mekanism
     'mekanism:block_charcoal',
@@ -303,13 +220,6 @@ JEIEvents.hideItems(event => {
     'structure_gel:orange_gel',
     'structure_gel:yellow_gel',
 
-    // Tetra
-    'tetra:modular_bow',
-    'tetra:modular_crossbow',
-    'tetra:modular_bow',
-    'tetra:modular_single',
-    'tetra:modular_shield',
-    'tetra:shootable_dummy',
 
     // Twilight Forest
     'twilightforest:uncrafting_table',

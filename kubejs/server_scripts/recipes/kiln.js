@@ -47,8 +47,6 @@ ServerEvents.recipes(event => {
   // bake('blue_skies:cracked_lunar_stonebrick', 'blue_skies:lunar_stonebrick');
   // bake('blue_skies:cracked_turquoise_stonebrick', 'blue_skies:turquoise_stonebrick');
 
-  // Botania
-  bake('botania:cracked_livingrock_bricks', 'botania:livingrock_bricks');
 
   // Create Deco
   // bake('createdeco:cracked_blue_bricks', 'createdeco:blue_bricks');
@@ -97,16 +95,8 @@ ServerEvents.recipes(event => {
   bake('forbidden_arcanus:cracked_polished_darkstone_bricks', 'forbidden_arcanus:polished_darkstone_bricks');
 
   // Immersive Engineering
-  bake('immersiveengineering:concrete_brick_cracked', 'immersiveengineering:concrete_brick');
-  bake('immersiveengineering:hempcrete_brick_cracked', 'immersiveengineering:hempcrete_brick');
 
   // Malum
-  // bake('malum:cracked_small_tainted_rock_bricks', 'malum:small_tainted_rock_bricks');
-  // bake('malum:cracked_tainted_rock_bricks', 'malum:tainted_rock_bricks');
-  // bake('malum:cracked_tainted_rock_tiles', 'malum:tainted_rock_tiles');
-  // bake('malum:cracked_small_twisted_rock_bricks', 'malum:small_twisted_rock_bricks');
-  // bake('malum:cracked_twisted_rock_bricks', 'malum:twisted_rock_bricks');
-  // bake('malum:cracked_twisted_rock_tiles', 'malum:twisted_rock_tiles');
 
   // Twilight Foresst
   bake('twilightforest:cracked_castle_brick', 'twilightforest:castle_brick');

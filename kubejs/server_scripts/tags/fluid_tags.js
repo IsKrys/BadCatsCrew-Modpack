@@ -21,10 +21,6 @@ ServerEvents.tags('fluid', event => {
     'ad_astra:flowing_oil',
     'ad_astra:cryo_fuel',
     'ad_astra:flowing_cryo_fuel',
-    'createaddition:bioethanol',
-    'createaddition:flowing_bioethanol',
-    'createaddition:seed_oil',
-    'createaddition:flowing_seed_oil',
     'enlightened_end:ooze_fluid',
     'enlightened_end:flowing_ooze_fluid',
   ]);

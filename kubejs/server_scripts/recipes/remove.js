@@ -33,11 +33,6 @@ ServerEvents.recipes(event => {
     'ars_nouveau:archwood_to_chest', // Duplicate Recipe.
 
     // Ad Astra
-    'ad_astra:compressing/iron_plate_from_compressing_iron_ingot',
-    'ad_astra:compressing/steel_plate_from_compressing_steel_ingot',
-    'ad_astra:hammering/iron_plate',
-    'ad_astra:hammering/steel_plate',
-    'ad_astra:recipes/iron_rod',
     'ad_astra:recipes/steel_block',
     'ad_astra:recipes/steel_ingot',
     'ad_astra:recipes/steel_nugget',
@@ -45,7 +40,6 @@ ServerEvents.recipes(event => {
     'ad_astra:recipes/steel_ingot_from_nuggets',
 
     // The Aether
-    'aether:skyroot_beehive', // EveryCompat includes a proper one.
     'aether:skyroot_barrel',
     'aether:skyroot_cartography_table',
     'aether:skyroot_chest',
@@ -64,8 +58,6 @@ ServerEvents.recipes(event => {
     // Alex's Mobs
     'alexsmobs:bonemeal_from_fish_bones', // Aquaculture recipe now works with any fish bones.
 
-    // Botania
-    'botania:pure_daisy/sand', // Now made from Soulless Sand, which is made from Soul Sand.
 
     // Darker Depths
     //'darkerdepths:rope', // Replaced with Supplementaries Rope
@@ -82,18 +74,6 @@ ServerEvents.recipes(event => {
     //'ecologics:surface_moss',
     //'ecologics:moss_block',
 
-    // Embers
-    'embers:lead_ingot_to_block',
-    'embers:lead_block_to_ingot',
-    'embers:lead_nugget_to_ingot',
-    'embers:lead_ingot_to_nugget',
-    'embers:lead_raw_block_to_raw',
-    'embers:lead_raw_to_raw_block',
-    'embers:silver_block_to_ingot',
-    'embers:silver_nugget_to_ingot',
-    'embers:silver_ingot_to_nugget',
-    'embers:silver_raw_block_to_raw',
-    'embers:silver_raw_to_raw_block',
 
     // Farmer's Delight
     //'farmersdelight:cake_from_milk_bottle', // Redundant: Same as Neapolitan's recipe.
@@ -101,48 +81,14 @@ ServerEvents.recipes(event => {
     // Forbidden and Arcanus
     'forbidden_arcanus:ender_pearl_fragment', // Re-added later.
 
-    // Galosphere
-    'galosphere:raw_silver',
-    'galosphere:raw_silver_block',
-    'galosphere:silver_ingot_from_nuggets',
-    'galosphere:silver_ingot',
-    'galosphere:silver_nugget',
 
-    // Immersive Engineering
-    'immersiveengineering:crafting/paper_from_sawdust', // Removed since Mekanism method made this redundant.
-    'immersiveengineering:crusher/nether_wart', // Removed to avoid nether wart duping.
-    'immersiveengineering:metalpress/blaze_rod', // Removed to avoid blaze powder duping.
-    'immersiveengineering:smelting/ingot_uranium',
-    'immersiveengineering:smelting/ingot_uranium2',
-    'immersiveengineering:smelting/ingot_uranium_from_blasting',
-    'immersiveengineering:smelting/ingot_uranium_from_blasting2',
     
     // Redundant IE Metal Recipes (either duplicate or replaced)
-    'immersiveengineering:crafting/ingot_lead_to_storage_lead',
-    'immersiveengineering:crafting/ingot_uranium_to_storage_uranium',
-    'immersiveengineering:crafting/ingot_silver_to_storage_silver',
-    'immersiveengineering:crafting/ingot_steel_to_storage_steel',
 
-    'immersiveengineering:crafting/storage_lead_to_ingot_lead',
-    'immersiveengineering:crafting/storage_uranium_to_ingot_uranium',
-    'immersiveengineering:crafting/storage_steel_to_ingot_steel',
 
-    'immersiveengineering:crafting/nugget_copper_to_copper_ingot',
-    'immersiveengineering:crafting/nugget_lead_to_ingot_lead',
-    'immersiveengineering:crafting/nugget_uranium_to_ingot_uranium',
-    'immersiveengineering:crafting/nugget_silver_to_ingot_silver',
-    'immersiveengineering:crafting/nugget_steel_to_ingot_steel',
 
-    'immersiveengineering:crafting/copper_ingot_to_nugget_copper',
-    'immersiveengineering:crafting/ingot_lead_to_nugget_lead',
-    'immersiveengineering:crafting/ingot_uranium_to_nugget_uranium',
-    'immersiveengineering:crafting/ingot_steel_to_nugget_steel',
 
-    'immersiveengineering:crafting/raw_block_lead_to_raw_lead',
-    'immersiveengineering:crafting/raw_block_uranium_to_raw_uranium',
 
-    'immersiveengineering:crafting/raw_lead_to_raw_block_lead',
-    'immersiveengineering:crafting/raw_uranium_to_raw_block_uranium',
 
     // Mekanism
     'mekanism:charcoal',
@@ -173,11 +119,6 @@ ServerEvents.recipes(event => {
     'mekanismtools:lapis_lazuli/armor/leggings',
     'mekanismtools:lapis_lazuli/armor/boots',
 
-    // MineColonies
-    'minecolonies:chainmailhelmet', // Replaced with a different recipe.
-    'minecolonies:chainmailchestplate', // Replaced with a different recipe.
-    'minecolonies:chainmailleggings', // Replaced with a different recipe.
-    'minecolonies:chainmailboots', // Replaced with a different recipe.
 
     // Minecraft
     'minecraft:cake', // Duplicate Recipe.
@@ -187,10 +128,6 @@ ServerEvents.recipes(event => {
     // Phantasmic
     'nourished_nether:smelt_soul_sand', // Conflicts with Scoria smelting.
 
-    // PneumaticCraft: Repressurized
-    'pneumaticcraft:copper_nugget', // Duplicate Recipe.
-    'pneumaticcraft:speed_upgrade', // Broken by KubeJS, fixed with a replacement recipe.
-    'pneumaticcraft:speed_upgrade_from_glycerol', // Broken by KubeJS, fixed with a replacement recipe.
 
     // Quark
     'quark:building/crafting/oak_bookshelf', // Duplicate recipe.

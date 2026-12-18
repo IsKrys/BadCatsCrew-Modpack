@@ -54,20 +54,11 @@ ServerEvents.recipes(event => {
     }
   
     // Conversion between stone of the same type.
-    scConvert(['alexscaves:limestone', 'create:limestone', 'quark:limestone']);
+    scConvert(['alexscaves:limestone', 'quark:limestone']);
     //scConvert(['darkerdepths:shale', 'quark:shale']);
     scConvert(['ad_astra:sky_stone', 'ae2:sky_stone_block']);
   
-    // PneumaticCraft
-    cut('pneumaticcraft:compressed_brick_tile', 'pneumaticcraft:compressed_stone');
-    cut('pneumaticcraft:compressed_brick_pillar', 'pneumaticcraft:compressed_stone');
-    cut('2x pneumaticcraft:compressed_brick_slab', 'pneumaticcraft:compressed_stone');
-    cut('pneumaticcraft:compressed_brick_stairs', 'pneumaticcraft:compressed_stone');
-    cut('2x v_slab_compat:pneumaticcraft/compressed_brick_vertical_slab', 'pneumaticcraft:compressed_stone');
-    cut('pneumaticcraft:compressed_brick_wall', 'pneumaticcraft:compressed_stone');
   
-    // Tetra
-    cut('2x tetra:forged_platform_slab', 'tetra:forged_platform');
   
     // Twilight Forest
     cut('twilightforest:nagastone_pillar', 'twilightforest:nagastone');

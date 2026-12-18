@@ -49,8 +49,4 @@ ServerEvents.recipes(event => {
     fixRecipe(recipe);
   });
 
-  // Fix EveryCompat recipes.
-  event.forEachRecipe({ output: /everycomp:vf\S+/ }, recipe => {
-    fixRecipe(recipe);
-  });
 });
