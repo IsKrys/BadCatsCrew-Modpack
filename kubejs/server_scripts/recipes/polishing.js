@@ -15,10 +15,10 @@ ServerEvents.recipes(event => {
   };
 
   [
-    'sullysmod:grindstone_polishing/polished_jade_from_jade_ore',
-    'sullysmod:grindstone_polishing/polished_jade_from_rough_jade',
-    'sullysmod:grindstone_polishing/polished_jade_from_deepslate_jade_ore',
+    'sullysmod:grindstone_polishing/jade_from_jade_ore',
+    'sullysmod:grindstone_polishing/jade_from_rough_jade',
+    'sullysmod:grindstone_polishing/jade_from_deepslate_jade_ore',
   ].forEach((recipeID) => event.remove({id: recipeID}));
 
-  polish('sullysmod:polished_jade', 'sullysmod:rough_jade');
+  polish('sullysmod:jade', 'sullysmod:rough_jade');
 });

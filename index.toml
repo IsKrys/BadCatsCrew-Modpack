@@ -94,7 +94,7 @@ hash = "0417d37148af040ad823ab8a84774c3a33aa0ae180f05f07abcfc522c5c0462e"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "cf6100cb14a96b8c1be57d8edd91eab0a8337c2932193e8c8619485e806fcf0a"
+hash = "e66d18c30d226af65cdbfff7b6058a6d27bd0d4032fd1c6d90778d887d2df858"
 
 [[files]]
 file = "config/fml.toml"
@@ -406,15 +406,15 @@ hash = "5096ea7ff19e8ca0aee0d264ac59292fb3fc8469267b1460cb7416c9523e6207"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/mekanism.js"
-hash = "2408c8f9d52287d30ca5fed12cbf3cb02f088572b863ee365c784264d0b464a3"
+hash = "3150d7b488e0e06580c224c99060eb799fa0f6b97ee32e7b61545d2abb2599e5"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/polishing.js"
-hash = "7bad0e11a2225a89549eb0068fab0fc2c58a1d87420bf6a5794adf3901e84ee2"
+hash = "853439ebbefb5f729cf97c310730fa9a391f7de760e51b9e1bf82c1c97d93176"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/pressing.js"
-hash = "a02efb419d4f125c126a86459e29448f390240b058cad8f18efc19c59e974267"
+hash = "a90cd26cdd1667ae98e7174ee66076082e19dc73bc0a399d472459f7d9562445"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/remove.js"
@@ -781,8 +781,8 @@ file = "mods/almanac-1.20.x-forge-1.0.2.jar"
 hash = "b8e0b42329c11739201d132bc99720e8205badc4ce862b30e4eec04b833e3419"
 
 [[files]]
-file = "mods/amendments-1.20-1.2.19.jar"
-hash = "f0e399a37a4d4a1bac1c4e3cd3feeacd760d049b53f7cc4d5f728f5dfd53fe0a"
+file = "mods/amendments-1.20-2.2.6.jar"
+hash = "46c7e1276bc77a0843267a6aeee381af61f16bedc7949447fff49eeb7aeb7917"
 
 [[files]]
 file = "mods/appleskin-forge-mc1.20.1-2.5.1.jar"
@@ -1294,10 +1294,6 @@ file = "mods/rightclickharvest-forge-4.5.3+1.20.1.jar"
 hash = "a6604dca75ad71b07926ff8ffbd555f48be1610936f3b03a91e9724289e622e5"
 
 [[files]]
-file = "mods/saintsdragons-0.9.88-ascension-compat-v6+forge-1.20.1.jar"
-hash = "9f899d5350945204a3d70a4c18da25bc23e683fc02bfffa0082cc5cae881c657"
-
-[[files]]
 file = "mods/savage_and_ravage-1.20.1-6.0.0.jar"
 hash = "0366ec0f2914c95d49541f2f8e8cc633d62b14d418efc3076623d0a1977f36bd"
 
@@ -1346,8 +1342,8 @@ file = "mods/supplementaries-1.20-3.1.45-forge.jar"
 hash = "120608f1a43a63701ba24f42f3d3fe2baa9e846b22d2483a5c5b3614c4e3bdca"
 
 [[files]]
-file = "mods/suppsquared-1.20-1.1.21.jar"
-hash = "07c349fafc01bb32483cc73453bd3bfb5dc564fa7a5eb022776bc63b2623ea72"
+file = "mods/suppsquared-1.20-1.1.29.jar"
+hash = "a972bcd468df4151d26bdfe5602e6e16fbd22efa23ba222e136d8b90c533d6bd"
 
 [[files]]
 file = "mods/the-conjurer-1.20.1-1.1.6.jar"
