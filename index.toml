@@ -94,7 +94,7 @@ hash = "0417d37148af040ad823ab8a84774c3a33aa0ae180f05f07abcfc522c5c0462e"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "6a46a071048b2b3dae7e856c92561d2a695465af52226e676bb70c6f913c287e"
+hash = "cf6100cb14a96b8c1be57d8edd91eab0a8337c2932193e8c8619485e806fcf0a"
 
 [[files]]
 file = "config/fml.toml"
@@ -1292,6 +1292,10 @@ hash = "fed2211429301bf043864183cab9ab8e92d4cc4dbb9e488ce6c75217c54584a6"
 [[files]]
 file = "mods/rightclickharvest-forge-4.5.3+1.20.1.jar"
 hash = "a6604dca75ad71b07926ff8ffbd555f48be1610936f3b03a91e9724289e622e5"
+
+[[files]]
+file = "mods/saintsdragons-0.9.88-ascension-compat-v6+forge-1.20.1.jar"
+hash = "9f899d5350945204a3d70a4c18da25bc23e683fc02bfffa0082cc5cae881c657"
 
 [[files]]
 file = "mods/savage_and_ravage-1.20.1-6.0.0.jar"
