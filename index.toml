@@ -94,7 +94,7 @@ hash = "0417d37148af040ad823ab8a84774c3a33aa0ae180f05f07abcfc522c5c0462e"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "8cbe74bcc7b2d09ec3f9dfadb26fbc13d8e7ba4a22c636ea749e8d066128fd18"
+hash = "6a46a071048b2b3dae7e856c92561d2a695465af52226e676bb70c6f913c287e"
 
 [[files]]
 file = "config/fml.toml"
