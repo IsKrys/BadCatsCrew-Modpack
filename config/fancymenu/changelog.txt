@@ -1,2 +1,2 @@
-﻿Ultima actualizacion (20/12/2026):
-- Alpha 118
+﻿Ultima actualizacion (23/12/2026):
+- Renovacion Completa de modelos y rendimiento
