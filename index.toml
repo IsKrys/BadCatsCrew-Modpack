@@ -94,7 +94,7 @@ hash = "0417d37148af040ad823ab8a84774c3a33aa0ae180f05f07abcfc522c5c0462e"
 
 [[files]]
 file = "config/fancymenu/changelog.txt"
-hash = "98d9d70cf784c4a4b391f21d36efff51fb742574149f0e96be6c286bd815deb5"
+hash = "4ebf04b51eede5b91b2bf3e562bc4ac03619f946f38914bdcfc496ef19d8635b"
 
 [[files]]
 file = "config/fml.toml"
@@ -842,7 +842,7 @@ hash = "b39b1aa5882b81f4a53710f841232e25c2eecb577bbde2f399c34bba5fee6e04"
 
 [[files]]
 file = "mods/ascension-beyond-mortality.pw.toml"
-hash = "8a44cec9194ed54954e16a1fe8147edfae7679002090c48a5c85246921d641dc"
+hash = "ab27a16e9a06d27e9c6dd1d78fe1a13a711905acb629456a1f481712f656a47c"
 metafile = true
 
 [[files]]

@@ -1,8 +1,8 @@
 name = "ascension-beyond-mortality"
-filename = "Ascension-Beyond-Mortality-2.0.0-alpha.161.jar"
+filename = "Ascension-Beyond-Mortality-2.0.0-alpha.168.jar"
 side = "both"
 
 [download]
-url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/v1.0-lite/Ascension-Beyond-Mortality-2.0.0-alpha.161.jar"
+url = "https://github.com/IsKrys/BadCatsCrew-Modpack/releases/download/v1.0-lite/Ascension-Beyond-Mortality-2.0.0-alpha.168.jar"
 hash-format = "sha256"
-hash = "939c67ca1c1aa655b43ca9e14665d6cee89448a06008aa9a708ded478c9a4f33"
+hash = "cebb80bc330cc466906adc96d2f2ef87a7752ecf0d5d655009ace3e6388cad21"
